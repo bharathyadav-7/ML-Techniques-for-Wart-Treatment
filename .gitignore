@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+
+# Notebooks and editor files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Local datasets and trained model artifacts (do not publish without permission)
+*.xlsx
+*.xls
+*.csv
+*.pkl
+*.joblib
+
+# Generated outputs
+*.png
+*.jpg
+*.pdf
+*.log
